@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Balayage & Haircuts | STIL Salon Serbia</title>
+    <meta name="description" content="Discover STIL, Serbia's premier hair salon. Expert balayage, precision cuts, and premium hair care. Book your personalized styling experience today.">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- DESIGN SYSTEM & VARIABLES --- */
+        :root {
+            --primary-black: #121212;
+            --pure-white: #FFFFFF;
+            --warm-beige: #F7F5F2;
+            --text-gray: #4A4A4A;
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Inter', sans-serif;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--primary-black);
+            background-color: var(--pure-white);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3 {
+            font-family: var(--font-heading);
+            font-weight: 400;
+        }
+
+        /* --- BUTTONS --- */
+        .btn {
+            display: inline-block;
+            padding: 14px 28px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: var(--transition);
+            cursor: pointer;
+            border: 1px solid var(--primary-black);
+        }
+
+        .btn-solid {
+            background-color: var(--primary-black);
+            color: var(--pure-white);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .btn-solid:hover {
+            background-color: #333;
+            transform: translateY(-2px);
+        }
+
+        .btn-ghost {
+            background-color: transparent;
+            color: var(--primary-black);
+        }
+
+        .btn-ghost:hover {
+            background-color: var(--warm-beige);
+        }
+
+        /* --- NAVIGATION --- */
+        header {
+            position: sticky;
+            top: 0;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-decoration: none;
+            color: var(--primary-black);
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: var(--text-gray);
+            font-size: 0.9rem;
+            transition: var(--transition);
+        }
+
+        nav a:hover {
+            color: var(--primary-black);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 5%;
+            /* Placeholder for luxury salon image */
+            background: linear-gradient(rgba(247, 245, 242, 0.8), rgba(247, 245, 242, 0.9)), url('https://images.unsplash.com/photo-1562322140-8baeececf3ce?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80') center/cover;
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .hero h1 {
+            font-size: clamp(3rem, 5vw, 5rem);
+            margin-bottom: 20px;
+            line-height: 1.1;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-gray);
+            margin-bottom: 40px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        /* --- TRUST SECTION --- */
+        .trust-bar {
+            background-color: var(--primary-black);
+            color: var(--pure-white);
+            padding: 40px 5%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            text-align: center;
+        }
+
+        .trust-item h3 {
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+        }
+
+        .trust-item p {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #AAA;
+        }
+
+        /* --- SERVICES PREVIEW --- */
+        .services {
+            padding: 100px 5%;
+            background-color: var(--pure-white);
+            text-align: center;
+        }
+
+        .section-header {
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            text-align: left;
+        }
+
+        .service-card {
+            background-color: var(--warm-beige);
+            padding: 40px 30px;
+            border-radius: 4px;
+            transition: var(--transition);
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .service-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+        }
+
+        .service-card p {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+        }
+
+        /* --- MOBILE RESPONSIVENESS --- */
+        @media (max-width: 768px) {
+            .hero-buttons {
+                flex-direction: column;
+            }
+            nav {
+                display: none; /* In production, replace with a hamburger menu */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">STIL.</a>
+        <nav>
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#pricing">Pricing</a>
+        </nav>
+        <a href="#book" class="btn btn-solid">Book Now</a>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Your style. Perfected.</h1>
+            <p>Precision cuts, flawless color, and premium care. Discover your ultimate hair experience in Serbia.</p>
+            <div class="hero-buttons">
+                <a href="#book" class="btn btn-solid">Book Your Appointment</a>
+                <a href="#services" class="btn btn-ghost">View Services</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="trust-bar">
+        <div class="trust-item">
+            <h3>5.0 ★★★★★</h3>
+            <p>Google Rating</p>
+        </div>
+        <div class="trust-item">
+            <h3>5,000+</h3>
+            <p>Happy Clients</p>
+        </div>
+        <div class="trust-item">
+            <h3>10+ Years</h3>
+            <p>Expertise</p>
+        </div>
+        <div class="trust-item">
+            <h3>Certified</h3>
+            <p>Master Stylists</p>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="section-header">
+            <h2>Signature Services</h2>
+            <p style="color: var(--text-gray);">Tailored to your lifestyle. Executed with precision.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Women’s Haircut</h3>
+                <p>Precision cuts for the modern woman. Shape, movement, and effortless style tailored to your face.</p>
+            </div>
+            <div class="service-card">
+                <h3>Coloring & Balayage</h3>
+                <p>Multi-dimensional color and hand-painted, sun-kissed perfection. Seamless blending with stunning results.</p>
+            </div>
+            <div class="service-card">
+                <h3>Styling & Blowout</h3>
+                <p>Volume, texture, and shine that lasts. Perfect preparation for your next big event or night out.</p>
+            </div>
+            <div class="service-card">
+                <h3>Men’s Grooming</h3>
+                <p>Sharp, tailored cuts and refined finishing for the style-conscious man.</p>
+            </div>
+        </div>
+        <br><br>
+        <a href="#services-full" class="btn btn-ghost">View All Services</a>
+    </section>
+
+</body>
+</html>
